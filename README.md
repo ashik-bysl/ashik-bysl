@@ -38,5 +38,7 @@ Senior Software engineer with more than seven years of experience across backend
 
 ## 📊 GitHub Stats
 
-![Ashik's GitHub stats](https://github-readme-stats.vercel.app/api?username=ashik-bysl&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashik-bysl&layout=compact&hide_border=true)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashik-bysl&theme=default)
+![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ashik-bysl&theme=default)
+
+![GitHub streak](https://streak-stats.demolab.com?user=ashik-bysl&hide_border=true)
